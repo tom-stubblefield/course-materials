@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open https://ccforeveryone.com/fundamentals/course-intro)",
+      "Bash(open:*)",
+      "WebSearch",
+      "Bash(find:*)",
+      "Bash(brew --version:*)"
+    ]
+  }
+}
